@@ -1,0 +1,45 @@
+.footer {
+  background: #eee;
+  padding: calc(20 / 375 * 100vw) calc(20 / 375 * 100vw);
+  text-align: center;
+  @media screen and (min-width: 765px) {
+    padding: 2rem;
+  }
+  &__list {
+    margin-bottom: calc(10 / 375 * 100vw);
+    font-size: calc(12 / 375 * 100vw);
+    line-height: 1.5;
+    @media screen and (min-width: 765px) {
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+    }
+    li {
+      display: inline;
+      &:not(:first-of-type):before {
+        content: '/';
+        display: inline-block;
+        margin: 0 0.5em;
+        vertical-align: middle;
+      }
+      a {
+        color: #333;
+      }
+    }
+  }
+  &__caution {
+    margin-bottom: calc(10 / 375 * 100vw);
+    font-size: calc(10 / 375 * 100vw);
+    color: #999;
+    line-height: 1.5;
+    @media screen and (min-width: 765px) {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+  }
+  &__copyright {
+    font-size: calc(12 / 375 * 100vw);
+    @media screen and (min-width: 765px) {
+      font-size: 1.2rem;
+    }
+  }
+}
