@@ -69,6 +69,7 @@
 - `2612_Yahoo!_後半_セール依頼書.xlsx`の「クーポン」シート、B列に記載
 - B列に記載がない場合は「#」を記述
 - タイマー対象クーポンはA列の１−３行のみ
+- `<!-- ▽クーポン 二段組みver▽ -->` 内の `<ul class="coupon__bnrs--small">`〜`</ul>` に入れるクーポンはタイマー設定不要。A列の１−３行のクーポンでも、`data-start`・`data-end`（`test-` 付きも含む）属性は設定しない
 - タイマーの時間はC列ーF列に記載があれば設定する、なければ`data-start`と`data-end`属性は削除
 - タイマーの時間掲載がある場合`data-start`と`data-end`属性を設定するが、それぞれ`test-data-start`と`test-data-end`とする
 
