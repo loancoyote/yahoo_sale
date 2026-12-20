@@ -47,6 +47,9 @@
 
 - `2612_Yahoo!_後半_セール依頼書.xlsx`の「アイテム」シート、Y列に記載
 - Y列に記載がない場合は「#」を記述
+- 念のため、「アイテム」シートのB列（商品管理番号）と、Y列のURL末尾の単語が一致しているか確認する。一致しないものはHTMLを勝手に直さず、ユーザーに報告する
+  - 報告不要の例：B列 `yol106`／Y列 `https://store.shopping.yahoo.co.jp/queensshop/yol106`
+  - 報告必要の例：B列 `yol110`／Y列 `https://store.shopping.yahoo.co.jp/queensshop/yol106`
 - タイマーの時間はG列に記載があれば設定する、なければ`data-start`と`data-end`属性は削除
 - タイマーの時間掲載がある場合`data-start`と`data-end`属性を設定するが、それぞれ`test-data-start`と`test-data-end`とする
 - セクションの見出し行のG列にある期間（例：`～12/18 0:00`、`12/18 0:00～`）は、そのセクションの`div`に設定する。開始だけ・終了だけの場合は、該当する属性だけを設定する
