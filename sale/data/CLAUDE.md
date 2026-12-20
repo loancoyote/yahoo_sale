@@ -30,7 +30,7 @@
 
 ### 画像
 
-- 対象の画像は画像URL内に`261204_ys`の文字列が入っている画像この文字列を`261224_ys`に変更する
+- 対象の画像は画像URL内に`261204_ys`の文字列が入っている画像この文字列を`261224_ms`に変更する
 - 例`https://shopping.geocities.jp/queensshop/dir/img/sale/261204_ys/fv.jpg`
 - 画像はすでにYahooから支給されているストレージにアップ済み
 - 商品画像のファイル名は `itemNN.jpg` とし、番号は商品の`data-name`（`saleItemNN`）の番号とそろえる
